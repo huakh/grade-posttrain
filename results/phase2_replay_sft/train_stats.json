@@ -1,0 +1,56 @@
+{
+  "final_epoch": 7,
+  "global_step": 4950,
+  "final_avg_loss": 1.257096403656584,
+  "total_trainable_frames": 31697,
+  "teacher_source_frame_counts": {
+    "pre_collision_best": 10417,
+    "ego_shield_corrected": 4454,
+    "disk_recover_success": 11801,
+    "adversarial_survival": 3331,
+    "cross_model_best": 1694
+  },
+  "sampled_source_distribution": {
+    "disk_recover_success": 8827,
+    "pre_collision_best": 38189,
+    "ego_shield_corrected": 59695,
+    "cross_model_best": 19769,
+    "adversarial_survival": 31920
+  },
+  "sampled_source_pct": {
+    "disk_recover_success": 5.57,
+    "pre_collision_best": 24.11,
+    "ego_shield_corrected": 37.69,
+    "cross_model_best": 12.48,
+    "adversarial_survival": 20.15
+  },
+  "idm_source_ratio": 0.37230652743161813,
+  "adv_level_distribution": {
+    "attack": 10023,
+    "idm": 11801,
+    "mild": 5425,
+    "standard": 4448
+  },
+  "teacher_pool_stats": {
+    "adversarial_survival": {
+      "episodes": 38,
+      "frames": 2847
+    },
+    "cross_model_best": {
+      "episodes": 34,
+      "frames": 1960
+    },
+    "pre_collision_best": {
+      "episodes": 665,
+      "frames": 11624
+    },
+    "disk_recover_success": {
+      "episodes": 100,
+      "frames": 8072
+    },
+    "ego_shield_corrected": {
+      "episodes": 180,
+      "frames": 5851
+    }
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "scenario": "scene-0177_1npc_frontright_mild",
+    "ad_model": "uniad",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0368_1npc_rear_attack",
+    "ad_model": "uniad",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0368_1npc_rear_mild",
+    "ad_model": "uniad",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0383_adversarial_test",
+    "ad_model": "uniad",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0532_1npc_rearleft_attack",
+    "ad_model": "uniad",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0039_1npc_rear_idm_run2",
+    "ad_model": "ltf",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0056_1npc_rearleft_idm_run1",
+    "ad_model": "ltf",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0177_1npc_frontright_attack",
+    "ad_model": "ltf",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0177_1npc_rear_mild",
+    "ad_model": "ltf",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  },
+  {
+    "scenario": "scene-0532_1npc_rearleft_mild",
+    "ad_model": "ltf",
+    "issues": [
+      "missing_data.pkl",
+      "missing_infos.pkl",
+      "missing_eval.json"
+    ],
+    "ignored": true,
+    "ignore_reason": "empty directory (incomplete simulation run), all 3 files missing"
+  }
+]

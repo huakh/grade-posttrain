@@ -1,0 +1,68 @@
+{
+  "attack_0-1_<1.5s": {
+    "count": 865,
+    "collision_count": 555,
+    "collision_rate": 0.6416,
+    "sparse": false
+  },
+  "attack_0-1_>=1.5s": {
+    "count": 2243,
+    "collision_count": 1735,
+    "collision_rate": 0.7735,
+    "sparse": false
+  },
+  "attack_unknown": {
+    "count": 3,
+    "collision_count": 0,
+    "collision_rate": 0.0,
+    "sparse": true
+  },
+  "idm_0-1_<1.5s": {
+    "count": 506,
+    "collision_count": 343,
+    "collision_rate": 0.6779,
+    "sparse": false
+  },
+  "idm_0-1_>=1.5s": {
+    "count": 2177,
+    "collision_count": 1397,
+    "collision_rate": 0.6417,
+    "sparse": false
+  },
+  "idm_unknown": {
+    "count": 2,
+    "collision_count": 0,
+    "collision_rate": 0.0,
+    "sparse": true
+  },
+  "mild_0-1_<1.5s": {
+    "count": 284,
+    "collision_count": 265,
+    "collision_rate": 0.9331,
+    "sparse": false
+  },
+  "mild_0-1_>=1.5s": {
+    "count": 2295,
+    "collision_count": 1884,
+    "collision_rate": 0.8209,
+    "sparse": false
+  },
+  "mild_unknown": {
+    "count": 4,
+    "collision_count": 0,
+    "collision_rate": 0.0,
+    "sparse": true
+  },
+  "standard_0-1_<1.5s": {
+    "count": 272,
+    "collision_count": 257,
+    "collision_rate": 0.9449,
+    "sparse": false
+  },
+  "standard_0-1_>=1.5s": {
+    "count": 2315,
+    "collision_count": 2069,
+    "collision_rate": 0.8937,
+    "sparse": false
+  }
+}

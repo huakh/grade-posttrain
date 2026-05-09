@@ -1,0 +1,62 @@
+# Local / machine-specific (never push)
+logs/
+links/
+
+# Heavy derived data — regenerate with scripts + HUGSIM paths in README
+cache/
+teacher_pool/
+
+# Checkpoints & model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pb
+*.bin
+
+# Serialized Python blobs (often large)
+*.pkl
+*.pickle
+*.joblib
+
+# Audit per-episode vis frames (GB-scale; metrics stay in json/txt)
+audit/raw_plan_dump/**/*.jpg
+audit/raw_plan_dump/**/*.jpeg
+
+# Dense geometry & video (Phase 0 audit raw dumps, etc.)
+*.ply
+*.pcd
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# ML experiment tracking
+wandb/
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp
+*~

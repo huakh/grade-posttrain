@@ -1,0 +1,14 @@
+{
+  "total_frames": 9920,
+  "ade_mean": 1.0135436004065277,
+  "fde_mean": 1.970181268328921,
+  "idm_replay_count": 5005,
+  "idm_replay_ade": 0.9383269347972446,
+  "idm_replay_fde": 1.8305144250913934,
+  "disk_recover_count": 4912,
+  "disk_recover_ade": 1.0895448321573655,
+  "disk_recover_fde": 2.1110573251222045,
+  "hybrid_count": 3,
+  "hybrid_ade": 2.060663938522339,
+  "hybrid_fde": 4.319967746734619
+}

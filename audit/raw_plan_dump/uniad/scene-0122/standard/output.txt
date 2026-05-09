@@ -1,0 +1,58 @@
+/home/huakanghui/code/HUGSIM/ad_clients/UniAD_SIM
+projects.mmdet3d_plugin
+load checkpoint from local path: ckpts/uniad_base_e2e.pth
+2026-04-20 16:47:19,194 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,199 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,203 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,206 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,209 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,213 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,217 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,220 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,223 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,227 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,231 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,234 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,238 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,241 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,245 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,248 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,252 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,255 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,259 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,262 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,266 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,270 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,273 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,277 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,282 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2026-04-20 16:47:19,286 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+Ready for recieving
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0000_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0000_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0001_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0001_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0002_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0002_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0003_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0003_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0004_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0004_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0005_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/standard/uniad/0005_cam.jpg
+OpenCV: FFMPEG: tag 0x58564944/'DIVX' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'
+OpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'
+/home/huakanghui/code/HUGSIM_PostTrain

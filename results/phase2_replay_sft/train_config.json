@@ -1,0 +1,31 @@
+{
+  "phase": 2,
+  "ad_model": "uniad",
+  "lr": 1e-05,
+  "epochs": 7,
+  "batch_size": 32,
+  "weight_decay": 0.01,
+  "fp16": true,
+  "world_size": 1,
+  "train_frames": 31697,
+  "train_episodes": 1409,
+  "source_distribution": {
+    "pre_collision_best": 10417,
+    "ego_shield_corrected": 4454,
+    "disk_recover_success": 11801,
+    "adversarial_survival": 3331,
+    "cross_model_best": 1694
+  },
+  "adv_level_distribution": {
+    "attack": 10023,
+    "idm": 11801,
+    "mild": 5425,
+    "standard": 4448
+  },
+  "idm_source_ratio": 0.37230652743161813,
+  "teacher_pool_frames": 30354,
+  "teacher_pool_idm_frames": 8072,
+  "bev_mode": "surrogate",
+  "smoke_test": false,
+  "seed": 42
+}

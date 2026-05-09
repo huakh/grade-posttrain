@@ -1,0 +1,21 @@
+{
+  "ad_model": "uniad",
+  "lr": 1e-05,
+  "epochs": 1,
+  "batch_size": 32,
+  "weight_decay": 0.01,
+  "fp16": true,
+  "world_size": 4,
+  "train_frames": 32941,
+  "train_episodes": 2163,
+  "source_distribution": {
+    "idm_replay": 15869,
+    "disk_recover": 16678,
+    "hybrid": 394
+  },
+  "seed": 42,
+  "use_olor": false,
+  "olor_max_rollback": null,
+  "olor_min_rollback": null,
+  "olor_power": null
+}

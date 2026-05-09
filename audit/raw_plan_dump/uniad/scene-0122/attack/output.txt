@@ -1,0 +1,334 @@
+/home/huakanghui/code/HUGSIM/ad_clients/UniAD_SIM
+projects.mmdet3d_plugin
+load checkpoint from local path: ckpts/uniad_base_e2e.pth
+2026-04-20 16:43:40,545 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,550 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,554 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,557 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,561 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,565 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,568 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,572 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,576 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,579 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,582 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,586 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,590 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,593 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,597 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,600 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,604 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,607 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,611 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,615 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,618 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,622 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,625 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,629 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,635 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2026-04-20 16:43:40,639 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+Ready for recieving
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0000_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0000_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0001_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0001_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0002_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0002_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0003_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0003_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0004_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0004_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0005_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0005_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0006_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0006_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0007_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0007_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0008_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0008_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0009_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0009_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0010_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0010_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0011_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0011_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0012_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0012_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0013_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0013_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0014_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0014_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0015_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0015_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0016_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0016_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0017_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0017_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0018_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0018_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0019_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0019_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0020_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0020_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0021_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0021_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0022_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0022_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0023_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0023_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0024_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0024_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0025_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0025_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0026_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0026_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0027_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0027_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0028_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0028_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0029_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0029_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0030_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0030_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0031_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0031_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0032_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0032_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0033_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0033_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0034_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0034_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0035_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0035_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0036_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0036_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0037_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0037_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0038_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0038_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0039_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0039_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0040_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0040_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0041_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0041_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0042_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0042_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0043_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0043_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0044_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0044_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0045_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0045_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0046_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0046_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0047_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0047_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0048_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0048_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0049_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0049_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0050_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0050_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0051_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0051_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0052_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0052_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0053_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0053_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0054_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0054_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0055_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0055_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0056_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0056_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0057_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0057_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0058_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0058_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0059_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0059_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0060_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0060_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0061_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0061_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0062_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0062_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0063_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0063_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0064_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0064_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0065_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0065_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0066_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0066_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0067_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0067_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0068_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0068_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0069_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0069_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0070_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0070_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0071_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0071_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0072_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0072_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0073_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0073_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0074_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0122/attack/uniad/0074_cam.jpg
+received
+OpenCV: FFMPEG: tag 0x58564944/'DIVX' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'
+OpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'
+/home/huakanghui/code/HUGSIM_PostTrain

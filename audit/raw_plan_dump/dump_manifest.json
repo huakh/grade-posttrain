@@ -1,0 +1,760 @@
+{
+  "n_scenes": 20,
+  "scenes": [
+    "scene-0008",
+    "scene-0009",
+    "scene-0011",
+    "scene-0031",
+    "scene-0032",
+    "scene-0035",
+    "scene-0038",
+    "scene-0047",
+    "scene-0068",
+    "scene-0076",
+    "scene-0092",
+    "scene-0093",
+    "scene-0096",
+    "scene-0103",
+    "scene-0122",
+    "scene-0565",
+    "scene-0625",
+    "scene-0911",
+    "scene-0923",
+    "scene-0928"
+  ],
+  "adv_levels": [
+    "attack",
+    "standard",
+    "mild"
+  ],
+  "ad_models": [
+    "uniad",
+    "vad"
+  ],
+  "seed": 42,
+  "total_episodes": 120,
+  "max_episodes": 0,
+  "missing_combinations": 0,
+  "episodes": [
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0008",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0008_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0008",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0008_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0008",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0008_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0008",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0008_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0008",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0008_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0008",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0008_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0009",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0009_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0009",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0009_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0009",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0009_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0009",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0009_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0009",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0009_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0009",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0009_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0011",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0011_1npc_frontleft_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0011",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0011_1npc_frontleft_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0011",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0011_1npc_frontleft_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0011",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0011_1npc_frontleft_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0011",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0011_1npc_frontleft_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0011",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0011_1npc_frontleft_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0031",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0031_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0031",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0031_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0031",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0031_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0031",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0031_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0031",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0031_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0031",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0031_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0032",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0032_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0032",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0032_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0032",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0032_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0032",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0032_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0032",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0032_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0032",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0032_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0035",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0035_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0035",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0035_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0035",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0035_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0035",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0035_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0035",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0035_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0035",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0035_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0038",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0038_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0038",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0038_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0038",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0038_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0038",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0038_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0038",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0038_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0038",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0038_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0047",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0047_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0047",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0047_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0047",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0047_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0047",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0047_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0047",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0047_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0047",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0047_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0068",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0068_1npc_frontleft_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0068",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0068_1npc_frontleft_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0068",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0068_1npc_frontleft_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0068",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0068_1npc_frontleft_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0068",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0068_1npc_frontleft_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0068",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0068_1npc_frontleft_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0076",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0076_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0076",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0076_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0076",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0076_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0076",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0076_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0076",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0076_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0076",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0076_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0092",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0092_1npc_frontleft_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0092",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0092_1npc_frontleft_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0092",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0092_1npc_frontleft_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0092",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0092_1npc_frontleft_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0092",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0092_1npc_frontleft_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0092",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0092_1npc_frontleft_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0093",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0093_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0093",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0093_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0093",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0093_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0093",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0093_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0093",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0093_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0093",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0093_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0096",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0096_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0096",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0096_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0096",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0096_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0096",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0096_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0096",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0096_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0096",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0096_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0103",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0103_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0103",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0103_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0103",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0103_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0103",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0103_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0103",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0103_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0103",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0103_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0122",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0122_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0122",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0122_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0122",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0122_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0122",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0122_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0122",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0122_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0122",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0122_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0565",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0565_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0565",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0565_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0565",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0565_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0565",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0565_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0565",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0565_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0565",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0565_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0625",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0625_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0625",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0625_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0625",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0625_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0625",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0625_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0625",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0625_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0625",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0625_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0911",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0911_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0911",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0911_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0911",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0911_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0911",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0911_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0911",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0911_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0911",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0911_1npc_front_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0923",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0923_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0923",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0923_1npc_frontright_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0923",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0923_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0923",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0923_1npc_frontright_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0923",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0923_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0923",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0923_1npc_frontright_mild"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0928",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0928_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0928",
+      "adv_level": "attack",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0928_1npc_front_attack_run1"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0928",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0928_1npc_front_standard"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0928",
+      "adv_level": "standard",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0928_1npc_front_standard"
+    },
+    {
+      "ad_model": "uniad",
+      "scene_id": "scene-0928",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/uniad/scene-0928_1npc_front_mild"
+    },
+    {
+      "ad_model": "vad",
+      "scene_id": "scene-0928",
+      "adv_level": "mild",
+      "source_dir": "/home/huakanghui/code/HUGSIM_PostTrain/links/outputs/simulation/vad/scene-0928_1npc_front_mild"
+    }
+  ]
+}

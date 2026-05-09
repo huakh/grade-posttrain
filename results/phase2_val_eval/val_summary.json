@@ -1,0 +1,9 @@
+{
+  "split": "val",
+  "ad_model": "uniad",
+  "n_episodes": 457,
+  "mean_traj_error": 2.8304937120591305,
+  "median_traj_error": 2.817434612442465,
+  "collision_episodes": 358,
+  "mean_pdms": 0.5961754975371334
+}

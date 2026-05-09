@@ -1,0 +1,134 @@
+/home/huakanghui/code/HUGSIM/ad_clients/UniAD_SIM
+projects.mmdet3d_plugin
+load checkpoint from local path: ckpts/uniad_base_e2e.pth
+2026-04-20 16:28:22,760 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,765 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,768 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,772 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,776 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,780 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,784 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,787 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,791 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,795 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,798 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,802 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,805 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,809 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,812 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,816 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,820 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,823 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,827 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,830 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,834 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,837 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,841 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,845 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,850 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2026-04-20 16:28:22,854 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+Ready for recieving
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0000_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0000_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0001_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0001_cam.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0002_bev.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0003_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0002_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0003_cam.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0004_bev.jpg
+sent
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0005_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0004_cam.jpg
+sent
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0006_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0005_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0007_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0006_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0008_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0007_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0009_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0008_cam.jpg
+sent
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0010_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0009_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0011_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0010_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0012_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0011_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0013_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0012_cam.jpg
+sent
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0014_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0013_cam.jpg
+sent
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0015_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0014_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0016_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0015_cam.jpg
+sent
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0017_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0016_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0018_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0017_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0019_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0018_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0020_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0019_cam.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0020_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0021_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0021_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0022_bev.jpg
+received
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0023_bev.jpg
+received
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0022_cam.jpg
+sent
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0023_cam.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0024_bev.jpg
+saving to /home/huakanghui/code/HUGSIM_PostTrain/audit/raw_plan_dump/uniad/scene-0093/standard/uniad/0024_cam.jpg
+received
+OpenCV: FFMPEG: tag 0x58564944/'DIVX' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'
+OpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'
+/home/huakanghui/code/HUGSIM_PostTrain

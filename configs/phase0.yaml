@@ -1,0 +1,46 @@
+# Phase 0 configuration — frozen per plan
+# All paths are relative to HUGSIM_PostTrain root
+
+paths:
+  hugsim_root: /home/huakanghui/code/HUGSIM
+  posttrain_root: /home/huakanghui/code/HUGSIM_PostTrain
+  simulation_root: links/outputs/simulation
+  assets_root: links/assets
+  audit_dir: audit
+  cache_dir: cache
+
+phase0_pre:
+  n_scenes: 20
+  adv_levels: [attack, standard, mild]
+  ad_models: [uniad, vad]
+  seed: 42
+  total_episodes: 120  # 20 × 3 × 2
+
+phase0_a:
+  ad_models: [uniad, vad, ltf]
+  adv_level_min_count: 10  # whitelist threshold
+  required_files: [data.pkl, infos.pkl, eval.json]
+  optional_files: [video.mp4, scene.ply, ground.ply, meta.yaml, version_info.json]
+
+phase0_b:
+  risk_bucket_npc_threshold: 5.0     # meters
+  risk_bucket_npc_bins: [0-1, "2+"]
+  risk_bucket_ttc_threshold: 1.5     # seconds
+  risk_bucket_ttc_bins: ["<1.5s", ">=1.5s"]
+
+phase0_c:
+  split_seed: 42
+  train_ratio: 0.6
+  val_ratio: 0.2
+  test_ratio: 0.2
+
+label_recovery:
+  disk_recover:
+    global_p95: 0.10
+    step5_p95: 0.15
+    global_p99: 0.20
+  down_weight:
+    global_p95: 0.20
+    step5_p95: 0.30
+    global_p99: 0.40
+    loss_weight: 0.7

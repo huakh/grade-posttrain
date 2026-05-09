@@ -1,0 +1,10 @@
+---
+description: 回答语言偏好设置
+alwaysApply: true
+---
+
+# 语言偏好
+
+- 每次回答尽量使用中文
+- 相关技术术语可以使用英文（如 function、class、API、commit 等）
+- 代码注释和代码本身保持英文

@@ -1,0 +1,28 @@
+[project]
+name = "hugsim-posttrain"
+version = "0.1.0"
+description = "Post-training pipeline for HUGSIM adversarial closed-loop E2E autonomous driving"
+requires-python = ">=3.8"
+dependencies = [
+    "torch",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "wandb",
+    "faiss-cpu",
+    "decord",
+    "matplotlib",
+    "scipy",
+    "scikit-learn",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+include = ["posttrain*", "modified_src*"]
